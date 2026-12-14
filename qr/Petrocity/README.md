@@ -10,9 +10,12 @@
 | `petrocity-website-qr-logo.png` | QR with the Petrocity logo, 1640 × 1640 px |
 | `petrocity-website-qr.svg` | Plain vector version for print |
 | `petrocity-website-qr-logo.svg` | Logo vector version for print |
-| `PETROCITY LOGO.jpg` | Source logo used for the branded version |
+| `High_res_Petrocity_logo.pdf` | Master logo source: vector wordmark and 1000 × 991 mark |
+| `PETROCITY LOGO.jpg` | Legacy low-resolution source, kept as a fallback |
 
 Both PNGs were decoded successfully at 300 px, 500 px, 800 px and 1200 px, and as an 800 px JPEG at quality 80.
+
+The branded QR uses a 300 DPI crop of the PDF. The white background is kept intentionally: it gives the logo a clean panel and prevents QR modules showing through the mark.
 
 ## Print notes
 
